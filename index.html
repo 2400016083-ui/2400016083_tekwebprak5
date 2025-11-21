@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apollo Landing Page</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+      <img src="fotoku/logo-header.png" class="w-28" alt="Apollo Logo">
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center gap-8 text-sm">
+      <a href="#" class="hover:text-blue-600">Home</a>
+      <a href="#" class="hover:text-blue-600">Features</a>
+      <a href="#" class="hover:text-blue-600">Login</a>
+      <a class="px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700">Sign Up</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button id="hamburger" class="md:hidden p-2 border rounded text-lg">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="max-h-0 overflow-hidden transition-all duration-300 md:hidden bg-white border-t">
+    <nav class="flex flex-col px-6 py-4 gap-4 text-sm">
+      <a class="hover:text-blue-600">Home</a>
+      <a class="hover:text-blue-600">Features</a>
+      <a class="hover:text-blue-600">Login</a>
+      <a class="px-4 py-2 rounded bg-blue-600 text-white text-center hover:bg-blue-700">Sign Up</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="pt-32 pb-20 px-6">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 items-center gap-16">
+
+    <!-- Text -->
+    <div>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-blue-700 leading-tight">
+        LEARN, BUILD, & SHOWCASE <br> ALL IN ONE PLATFORM
+      </h1>
+
+      <p class="mt-4 text-gray-600">
+        APOLLO is the Advanced Programming and Online Learning Laboratory that combines LMS, Project Management, and Portfolio in a seamless ecosystem. Learn new skills, collaborate on real project, and showcase your achievements- all within one integrated platfrom.
+      </p>
+
+      <div class="flex gap-4 mt-6">
+        <a class="px-6 py-3 bg-blue-600 text-white rounded hover:bg-blue-700">
+          Get Started for Free
+        </a>
+        <a class="px-6 py-3 border border-blue-600 text-blue-600 rounded hover:bg-blue-50">
+          Explore Features
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero Image -->
+    <div>
+      <img src="fotoku/ilustation.png" class="w-full" alt="Hero Illustration">
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-20 bg-indigo-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <h2 class="text-center text-2xl font-semibold mb-10">
+      What You'll Get With Apollo
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <article class="p-6 bg-white shadow rounded-2xl hover:shadow-lg transition">
+        <img src="fotoku/LMS icon.png" class="w-12 mb-4 mx-auto">
+        <h3 class="font-bold text-center">Learning Management System</h3>
+        <p class="text-gray-600 text-center text-sm mt-2">
+          Learn with interactive modules and challenges.
+        </p>
+      </article>
+
+      <article class="p-6 bg-white shadow rounded-2xl hover:shadow-lg transition">
+        <img src="fotoku/PM icon.png" class="w-12 mb-4 mx-auto">
+        <h3 class="font-bold text-center">Project Management</h3>
+        <p class="text-gray-600 text-center text-sm mt-2">
+          Manage your tasks & projects efficiently.
+        </p>
+      </article>
+
+      <article class="p-6 bg-white shadow rounded-2xl hover:shadow-lg transition">
+        <img src="fotoku/Port icon.png" class="w-12 mb-4 mx-auto">
+        <h3 class="font-bold text-center">Portfolio Management</h3>
+        <p class="text-gray-600 text-center text-sm mt-2">
+          Showcase your best work in one place.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 px-6">
+  <div class="max-w-4xl mx-auto p-10 bg-blue-100 rounded-2xl shadow text-center">
+    <img src="fotoku/RoketCTA.png" class="w-10 mx-auto mb-4">
+    <h3 class="text-xl font-semibold">Ready to Launch Your Journey?</h3>
+    <p class="text-gray-600 mt-2">
+      Join Apollo today and experience the all-in-one ecosystem to learn programming, build real project, and showcase your portofolio. 
+    </p>
+    <a class="mt-6 inline-block px-6 py-3 bg-blue-600 text-white rounded hover:bg-blue-700">
+      Get Started Free
+    </a>
+  </div>
+</section>
+
+<<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-300 py-12 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+  
+      <!-- CONTACT -->
+      <div>
+        <img src="fotoku/logo-footer.png" class="w-24 mb-3">
+        <p class="text-sm">
+          Advanced Programming and Online Learning Laboratory
+        </p>
+  
+        <ul class="mt-4 text-sm space-y-3">
+  
+          <!-- TELEPON -->
+          <li class="flex items-center gap-3">
+            <img src="fotoku/solar_phone-linear.png" class="w-5 h-5" alt="Phone">
+            <span class="leading-none">+62 853 4814 0976</span>
+          </li>
+  
+          <!-- EMAIL -->
+          <li class="flex items-center gap-3">
+            <img src="fotoku/material-symbols_mail-outline.png" class="w-5 h-5" alt="Email">
+            <span class="leading-none">apollo@labs.com</span>
+          </li>
+  
+          <!-- LOKASI -->
+          <li class="flex items-center gap-3">
+            <img src="fotoku/tdesign_location.png" class="w-5 h-5" alt="Location">
+            <span class="leading-none">Kampus 4 Universitas Ahmad Dahlan</span>
+          </li>
+  
+        </ul>
+      </div>
+  
+      <!-- QUICK LINKS -->
+      <div>
+        <h3 class="font-semibold mb-3">Quick Links</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a class="hover:underline">Home</a></li>
+          <li><a class="hover:underline">Features</a></li>
+          <li><a class="hover:underline">How it works</a></li>
+        </ul>
+      </div>
+  
+      <!-- RESOURCES -->
+      <div>
+        <h3 class="font-semibold mb-3">Resources</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a class="hover:underline">Support</a></li>
+          <li><a class="hover:underline">Privacy Policy</a></li>
+          <li><a class="hover:underline">Terms of Use</a></li>
+        </ul>
+      </div>
+  
+    </div>
+  
+    <p class="text-center text-xs text-gray-500 mt-10">
+      ©2025 APOLLO — All rights reserved
+    </p>
+  </footer>
+  
